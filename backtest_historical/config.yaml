@@ -1,0 +1,44 @@
+history_days: 180
+
+timeframes:
+  - 1m
+  - 5m
+
+top_n_pairs: 100
+
+nominal_grid:
+  - 30
+  - 50
+  - 75
+  - 100
+  - 150
+  - 200
+  - 250
+  - 300
+  - 350
+  - 400
+  - 450
+  - 500
+
+exchanges:
+  mexc:
+    source: ccxt
+    taker_fee_bps: 10
+  okx:
+    source: ccxt
+    taker_fee_bps: 10
+  bybit:
+    source: ccxt
+    taker_fee_bps: 10
+  kucoin:
+    source: ccxt
+    taker_fee_bps: 10
+  gate:
+    source: ccxt
+    taker_fee_bps: 10
+  bitget:
+    source: ccxt
+    taker_fee_bps: 10
+  htx:
+    source: ccxt
+    taker_fee_bps: 10
